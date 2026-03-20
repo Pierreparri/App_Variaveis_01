@@ -2,7 +2,6 @@ import React from 'react';
 import { View, Text } from 'react-native';
 
 function App() {
-  // Definição das variáveis (Imagem 1)
   const TITULO = "VARIÁVEIS EM REACT NATIVE";
   const PARAGRAFO = "Variáveis são espaços de memória do computador destinados a \
 dados que são manipulados e alterados durante a execução de um \
@@ -14,7 +13,6 @@ nome das variáveis.";
   const RODAPÉ2 = "2026";
 
   return (
-    /* Estrutura e Estilização (Imagem 2) */
     <View style={{
       flex: 1, 
       backgroundColor: 'powderblue',
@@ -34,8 +32,6 @@ nome das variáveis.";
           {TITULO}
         </Text>
       </View>
-
-      {/* Bloco do Parágrafo */}
       <View style={{ 
         height: '70%', 
         marginTop: 10, 
@@ -46,8 +42,6 @@ nome das variáveis.";
           {PARAGRAFO}
         </Text>
       </View>
-
-      {/* Bloco do Rodapé */}
       <View style={{ 
         height: '10%', 
         flexDirection: 'row', 
